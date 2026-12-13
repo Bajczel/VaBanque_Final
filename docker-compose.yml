@@ -1,0 +1,23 @@
+# Local infrastructure for development: PostgreSQL for boards.
+# Start: docker compose up -d   (start-dev.cmd does it automatically)
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: vabanque-db
+    environment:
+      POSTGRES_DB: vabanque
+      POSTGRES_USER: vabanque
+      POSTGRES_PASSWORD: vabanque
+    ports:
+      - "5432:5432"
+    volumes:
+      - vabanque-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vabanque -d vabanque"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+
+volumes:
+  vabanque-db:

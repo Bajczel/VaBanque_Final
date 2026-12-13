@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "title": "Plansza przykładowa",
+  "description": "Plansza testowa do czasu powstania edytora tablic",
+  "rounds": [
+    {
+      "type": "SINGLE",
+      "categories": [
+        {
+          "title": "Historia",
+          "questions": [
+            { "value": 100, "prompt": "W którym roku odbył się chrzest Polski?", "answer": "966" },
+            { "value": 200, "prompt": "Jak nazywał się pierwszy koronowany król Polski?", "answer": "Bolesław Chrobry", "alternatives": ["Chrobry", "Bolesław I Chrobry"] },
+            { "value": 300, "prompt": "W którym roku stoczono bitwę pod Grunwaldem?", "answer": "1410" },
+            { "value": 400, "prompt": "Jak nazywa się unia z 1569 roku, która utworzyła Rzeczpospolitą Obojga Narodów?", "answer": "Unia lubelska", "alternatives": ["lubelska"] },
+            { "value": 500, "prompt": "Który król Polski dowodził odsieczą wiedeńską w 1683 roku?", "answer": "Jan III Sobieski", "alternatives": ["Sobieski", "Jan Sobieski"] }
+          ]
+        },
+        {
+          "title": "Geografia",
+          "questions": [
+            { "value": 100, "prompt": "Jaka jest najdłuższa rzeka w Polsce?", "answer": "Wisła" },
+            { "value": 200, "prompt": "Jak nazywa się najwyższy szczyt Polski?", "answer": "Rysy" },
+            { "value": 300, "prompt": "Stolicą którego państwa jest Canberra?", "answer": "Australii", "alternatives": ["Australia"] },
+            { "value": 400, "prompt": "Które jezioro jest największe w Polsce pod względem powierzchni?", "answer": "Śniardwy" },
+            { "value": 500, "prompt": "Przez ile państw przepływa Dunaj?", "answer": "10" }
+          ]
+        },
+        {
+          "title": "Nauka",
+          "questions": [
+            { "value": 100, "prompt": "Jaki symbol chemiczny ma złoto?", "answer": "Au" },
+            { "value": 200, "prompt": "Która planeta jest najbliżej Słońca?", "answer": "Merkury" },
+            { "value": 300, "prompt": "Ile kości ma szkielet dorosłego człowieka?", "answer": "206" },
+            { "value": 400, "prompt": "Jak nazywa się jednostka natężenia prądu elektrycznego?", "answer": "Amper" },
+            { "value": 500, "prompt": "Który pierwiastek odkryty przez Marię Skłodowską-Curie nazwano na cześć Polski?", "answer": "Polon" }
+          ]
+        },
+        {
+          "title": "Literatura",
+          "questions": [
+            { "value": 100, "prompt": "Kto napisał „Pana Tadeusza”?", "answer": "Adam Mickiewicz", "alternatives": ["Mickiewicz"] },
+            { "value": 200, "prompt": "Kto jest autorem „Quo vadis”?", "answer": "Henryk Sienkiewicz", "alternatives": ["Sienkiewicz"] },
+            { "value": 300, "prompt": "Kto napisał „Lalkę”?", "answer": "Bolesław Prus", "alternatives": ["Prus", "Aleksander Głowacki"] },
+            { "value": 400, "prompt": "Jak nazywa się główny bohater „Zbrodni i kary” Dostojewskiego?", "answer": "Rodion Raskolnikow", "alternatives": ["Raskolnikow", "Raskolnikov"] },
+            { "value": 500, "prompt": "Która polska poetka otrzymała Literacką Nagrodę Nobla w 1996 roku?", "answer": "Wisława Szymborska", "alternatives": ["Szymborska"] }
+          ]
+        },
+        {
+          "title": "Sport",
+          "questions": [
+            { "value": 100, "prompt": "Ilu zawodników jednej drużyny gra jednocześnie na boisku w piłce nożnej?", "answer": "11" },
+            { "value": 200, "prompt": "W jakim mieście odbyły się Letnie Igrzyska Olimpijskie w 2024 roku?", "answer": "W Paryżu", "alternatives": ["Paryż", "Paris"] },
+            { "value": 300, "prompt": "Który polski skoczek narciarski jest trzykrotnym indywidualnym mistrzem olimpijskim?", "answer": "Kamil Stoch", "alternatives": ["Stoch"] },
+            { "value": 400, "prompt": "Ile kilometrów liczy dystans maratonu?", "answer": "42,195 km" },
+            { "value": 500, "prompt": "W którym roku reprezentacja Polski w piłce nożnej po raz pierwszy zdobyła brązowy medal mistrzostw świata?", "answer": "1974" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "DOUBLE",
+      "categories": [
+        {
+          "title": "Kino",
+          "questions": [
+            { "value": 200, "prompt": "Kto wyreżyserował film „Lista Schindlera”?", "answer": "Steven Spielberg", "alternatives": ["Spielberg"] },
+            { "value": 400, "prompt": "Który reżyser otrzymał Oscara za reżyserię filmu „Pianista”?", "answer": "Roman Polański", "alternatives": ["Polański"] },
+            { "value": 600, "prompt": "Z jakiej serii filmów pochodzi zdanie „Niech Moc będzie z tobą”?", "answer": "Gwiezdne wojny", "alternatives": ["Star Wars"] },
+            { "value": 800, "prompt": "Jaki polski film zdobył Oscara dla najlepszego filmu nieanglojęzycznego w 2015 roku?", "answer": "„Ida”" },
+            { "value": 1000, "prompt": "Który polski kompozytor otrzymał Oscara za muzykę do filmu „Marzyciel”?", "answer": "Jan A.P. Kaczmarek", "alternatives": ["Kaczmarek", "Jan Kaczmarek", "Jan A. P. Kaczmarek"] }
+          ]
+        },
+        {
+          "title": "Muzyka",
+          "questions": [
+            { "value": 200, "prompt": "Kto skomponował „Poloneza As-dur” op. 53?", "answer": "Fryderyk Chopin", "alternatives": ["Chopin"] },
+            { "value": 400, "prompt": "Z jakiego kraju pochodzi zespół ABBA?", "answer": "Ze Szwecji", "alternatives": ["Szwecja"] },
+            { "value": 600, "prompt": "Ile strun ma standardowa gitara klasyczna?", "answer": "6" },
+            { "value": 800, "prompt": "Kto jest autorem słów polskiego hymnu narodowego?", "answer": "Józef Wybicki", "alternatives": ["Wybicki"] },
+            { "value": 1000, "prompt": "W którym mieście co pięć lat odbywa się Międzynarodowy Konkurs Pianistyczny im. Fryderyka Chopina?", "answer": "W Warszawie", "alternatives": ["Warszawa"] }
+          ]
+        },
+        {
+          "title": "Technologia",
+          "questions": [
+            { "value": 200, "prompt": "Co oznacza skrót WWW?", "answer": "World Wide Web" },
+            { "value": 400, "prompt": "Kto jest twórcą jądra systemu Linux?", "answer": "Linus Torvalds", "alternatives": ["Torvalds"] },
+            { "value": 600, "prompt": "Ile bitów ma jeden bajt?", "answer": "8" },
+            { "value": 800, "prompt": "W którym roku zaprezentowano pierwszego iPhone'a?", "answer": "2007" },
+            { "value": 1000, "prompt": "Jak brzmi skrót protokołu służącego do synchronizacji czasu w Internecie?", "answer": "NTP" }
+          ]
+        },
+        {
+          "title": "Przyroda",
+          "questions": [
+            { "value": 200, "prompt": "Jakie jest największe zwierzę żyjące na Ziemi?", "answer": "Płetwal błękitny", "alternatives": ["Płetwal"] },
+            { "value": 400, "prompt": "Ile nóg ma pająk?", "answer": "8" },
+            { "value": 600, "prompt": "Jak nazywa się proces, w którym rośliny wytwarzają glukozę przy użyciu światła?", "answer": "Fotosynteza" },
+            { "value": 800, "prompt": "Jak nazywa się największy ssak lądowy żyjący w Polsce?", "answer": "Żubr" },
+            { "value": 1000, "prompt": "Z ilu komór składa się żołądek krowy?", "answer": "4" }
+          ]
+        },
+        {
+          "title": "Polska",
+          "questions": [
+            { "value": 200, "prompt": "Które miasto było stolicą Polski przed Warszawą?", "answer": "Kraków" },
+            { "value": 400, "prompt": "Ile województw ma Polska?", "answer": "16" },
+            { "value": 600, "prompt": "W którym roku Polska wstąpiła do Unii Europejskiej?", "answer": "2004" },
+            { "value": 800, "prompt": "W którym mieście znajduje się najdłuższe drewniane molo w Europie?", "answer": "W Sopocie", "alternatives": ["Sopot"] },
+            { "value": 1000, "prompt": "W którym roku uchwalono Konstytucję 3 maja?", "answer": "1791" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "FINAL",
+      "categories": [
+        {
+          "title": "Kosmos",
+          "questions": [
+            { "value": 0, "prompt": "Jak nazywał się pierwszy człowiek, który poleciał w kosmos?", "answer": "Jurij Gagarin", "alternatives": ["Gagarin"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

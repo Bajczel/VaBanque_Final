@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    # In-memory H2 in PostgreSQL mode; the Flyway migrations are portable between both.
+    url: jdbc:h2:mem:vabanque;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""

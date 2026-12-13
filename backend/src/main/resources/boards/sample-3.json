@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "title": "Plansza przykładowa: Świat i popkultura",
+  "description": "Flagi, święta, matematyka, gry wideo, superbohaterowie i nie tylko",
+  "rounds": [
+    {
+      "type": "SINGLE",
+      "categories": [
+        {
+          "title": "Język polski",
+          "questions": [
+            { "value": 100, "prompt": "Ile przypadków ma język polski?", "answer": "7" },
+            { "value": 200, "prompt": "Jak nazywa się część mowy, która odpowiada na pytania „kto? co?”?", "answer": "Rzeczownik" },
+            { "value": 300, "prompt": "Jaka jest liczba mnoga słowa „człowiek”?", "answer": "Ludzie" },
+            { "value": 400, "prompt": "Jak nazywa się środek stylistyczny polegający na nadawaniu cech ludzkich zwierzętom lub przedmiotom?", "answer": "Personifikacja", "alternatives": ["Uosobienie"] },
+            { "value": 500, "prompt": "Jak nazywa się wyraz, który brzmi tak samo jak inny, ale ma inne znaczenie (np. „zamek”)?", "answer": "Homonim" }
+          ]
+        },
+        {
+          "title": "Flagi",
+          "questions": [
+            { "value": 100, "prompt": "Jakie dwa kolory ma flaga Polski?", "answer": "Biały i czerwony", "alternatives": ["Biało-czerwona", "Biały, czerwony"] },
+            { "value": 200, "prompt": "Jaki liść widnieje na fladze Kanady?", "answer": "Liść klonu", "alternatives": ["Klon", "Liść klonowy"] },
+            { "value": 300, "prompt": "Flaga którego kraju to czerwone koło na białym tle?", "answer": "Japonii", "alternatives": ["Japonia"] },
+            { "value": 400, "prompt": "Ile gwiazd jest na fladze Stanów Zjednoczonych?", "answer": "50" },
+            { "value": 500, "prompt": "Flaga którego państwa jako jedyna na świecie nie jest prostokątem?", "answer": "Nepalu", "alternatives": ["Nepal"] }
+          ]
+        },
+        {
+          "title": "Rekordy",
+          "questions": [
+            { "value": 100, "prompt": "Jaki jest najwyższy szczyt świata?", "answer": "Mount Everest", "alternatives": ["Everest", "Czomolungma"] },
+            { "value": 200, "prompt": "Jakie jest najszybsze zwierzę lądowe?", "answer": "Gepard" },
+            { "value": 300, "prompt": "Jaki jest największy ocean na Ziemi?", "answer": "Ocean Spokojny", "alternatives": ["Spokojny", "Pacyfik"] },
+            { "value": 400, "prompt": "Jak nazywa się najwyższy budynek świata, stojący w Dubaju?", "answer": "Burdż Chalifa", "alternatives": ["Burj Khalifa"] },
+            { "value": 500, "prompt": "Jak nazywa się najgłębszy rów oceaniczny na Ziemi?", "answer": "Rów Mariański", "alternatives": ["Mariański"] }
+          ]
+        },
+        {
+          "title": "Święta i tradycje",
+          "questions": [
+            { "value": 100, "prompt": "Którego dnia obchodzimy w Polsce Narodowe Święto Niepodległości?", "answer": "11 listopada" },
+            { "value": 200, "prompt": "Ile potraw według tradycji powinno być na stole wigilijnym?", "answer": "12" },
+            { "value": 300, "prompt": "W którym mieście odbywa się karnawał słynący z parad szkół samby?", "answer": "W Rio de Janeiro", "alternatives": ["Rio de Janeiro", "Rio"] },
+            { "value": 400, "prompt": "Jak nazywa się żydowskie Święto Świateł, obchodzone przez osiem dni?", "answer": "Chanuka", "alternatives": ["Chanukka", "Hanuka"] },
+            { "value": 500, "prompt": "Jak nazywa się meksykańskie święto zmarłych, obchodzone na początku listopada?", "answer": "Día de Muertos", "alternatives": ["Dia de Muertos", "Día de los Muertos", "Dia de los Muertos", "Dzień Zmarłych"] }
+          ]
+        },
+        {
+          "title": "Matematyka",
+          "questions": [
+            { "value": 100, "prompt": "Ile to jest 7 × 8?", "answer": "56" },
+            { "value": 200, "prompt": "Ile stopni wynosi suma kątów wewnętrznych trójkąta?", "answer": "180" },
+            { "value": 300, "prompt": "Jak nazywa się liczba większa od 1, która dzieli się tylko przez 1 i przez samą siebie?", "answer": "Liczba pierwsza", "alternatives": ["Pierwsza"] },
+            { "value": 400, "prompt": "Ile wynosi pierwiastek kwadratowy ze 144?", "answer": "12" },
+            { "value": 500, "prompt": "Jak nazywa się ciąg 0, 1, 1, 2, 3, 5, 8, 13…?", "answer": "Ciąg Fibonacciego", "alternatives": ["Fibonacci", "Fibonacciego"] }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "DOUBLE",
+      "categories": [
+        {
+          "title": "Gry wideo",
+          "questions": [
+            { "value": 200, "prompt": "Jak ma na imię wąsaty hydraulik w czerwonej czapce, maskotka Nintendo?", "answer": "Mario" },
+            { "value": 400, "prompt": "W jakiej grze buduje się świat z sześciennych bloków i ucieka przed Creeperami?", "answer": "Minecraft" },
+            { "value": 600, "prompt": "Które polskie studio stworzyło grę „Wiedźmin 3: Dziki Gon”?", "answer": "CD Projekt Red", "alternatives": ["CD Projekt", "CDPR"] },
+            { "value": 800, "prompt": "Jak nazywa się żółta postać, która zjada kropki w labiryncie i ucieka przed duchami?", "answer": "Pac-Man", "alternatives": ["Pacman"] },
+            { "value": 1000, "prompt": "Jak nazywa się konsola Sony, która zadebiutowała w Japonii w 1994 roku?", "answer": "PlayStation", "alternatives": ["PSX", "PS1"] }
+          ]
+        },
+        {
+          "title": "Słynne budowle",
+          "questions": [
+            { "value": 200, "prompt": "W jakim mieście stoi Wieża Eiffla?", "answer": "W Paryżu", "alternatives": ["Paryż"] },
+            { "value": 400, "prompt": "W jakim mieście znajduje się Koloseum?", "answer": "W Rzymie", "alternatives": ["Rzym"] },
+            { "value": 600, "prompt": "W którym kraju stoi Tadż Mahal?", "answer": "W Indiach", "alternatives": ["Indie"] },
+            { "value": 800, "prompt": "Jak nazywa się wciąż budowana bazylika w Barcelonie, zaprojektowana przez Antoniego Gaudíego?", "answer": "Sagrada Família", "alternatives": ["Sagrada Familia"] },
+            { "value": 1000, "prompt": "W którym roku oddano do użytku Pałac Kultury i Nauki w Warszawie?", "answer": "1955" }
+          ]
+        },
+        {
+          "title": "Superbohaterowie",
+          "questions": [
+            { "value": 200, "prompt": "Jak naprawdę nazywa się Spider-Man?", "answer": "Peter Parker", "alternatives": ["Parker"] },
+            { "value": 400, "prompt": "W jakim mieście działa Batman?", "answer": "W Gotham", "alternatives": ["Gotham", "Gotham City"] },
+            { "value": 600, "prompt": "Z jakiej planety pochodzi Superman?", "answer": "Krypton" },
+            { "value": 800, "prompt": "Z jakiego fikcyjnego metalu jest zrobiona tarcza Kapitana Ameryki?", "answer": "Wibranium", "alternatives": ["Vibranium"] },
+            { "value": 1000, "prompt": "Jak nazywa się afrykańskie państwo, którym rządzi Czarna Pantera?", "answer": "Wakanda" }
+          ]
+        },
+        {
+          "title": "Zdrowie",
+          "questions": [
+            { "value": 200, "prompt": "Która witamina powstaje w skórze pod wpływem promieni słonecznych?", "answer": "Witamina D", "alternatives": ["D"] },
+            { "value": 400, "prompt": "Jak nazywa się lekarz specjalizujący się w chorobach serca?", "answer": "Kardiolog" },
+            { "value": 600, "prompt": "Kto odkrył penicylinę?", "answer": "Alexander Fleming", "alternatives": ["Fleming"] },
+            { "value": 800, "prompt": "Jaka grupa krwi jest nazywana „uniwersalnym dawcą”?", "answer": "0 Rh−", "alternatives": ["0 Rh-", "0 minus", "0-", "Zero minus"] },
+            { "value": 1000, "prompt": "Kto w 1796 roku przeprowadził pierwsze szczepienie przeciw ospie prawdziwej?", "answer": "Edward Jenner", "alternatives": ["Jenner"] }
+          ]
+        },
+        {
+          "title": "Transport",
+          "questions": [
+            { "value": 200, "prompt": "Jak nazywa się podziemna kolej miejska w Warszawie?", "answer": "Metro" },
+            { "value": 400, "prompt": "Jaki naddźwiękowy samolot pasażerski latał w latach 1976–2003?", "answer": "Concorde" },
+            { "value": 600, "prompt": "Z jakim krajem Francję łączy tunel pod kanałem La Manche?", "answer": "Z Wielką Brytanią", "alternatives": ["Wielka Brytania", "Anglia", "Z Anglią"] },
+            { "value": 800, "prompt": "Imię którego kompozytora nosi największe lotnisko w Polsce?", "answer": "Fryderyka Chopina", "alternatives": ["Chopin", "Chopina", "Fryderyk Chopin"] },
+            { "value": 1000, "prompt": "W którym roku w Londynie otwarto pierwszą na świecie linię metra?", "answer": "1863" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "FINAL",
+      "categories": [
+        {
+          "title": "Nagroda Nobla",
+          "questions": [
+            { "value": 0, "prompt": "Który polski pisarz otrzymał w 1924 roku Literacką Nagrodę Nobla, przede wszystkim za powieść „Chłopi”?", "answer": "Władysław Reymont", "alternatives": ["Reymont", "Władysław Stanisław Reymont"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

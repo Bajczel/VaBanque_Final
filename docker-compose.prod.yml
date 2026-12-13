@@ -1,0 +1,56 @@
+# Production on a VPS: PostgreSQL + backend + Caddy (frontend and HTTPS).
+# Settings come from the .env file next to this file (see .env.example).
+# Start / update:  docker compose -f docker-compose.prod.yml up -d --build
+name: vabanque-prod
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: vabanque
+      POSTGRES_USER: vabanque
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Ustaw DB_PASSWORD w pliku .env}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vabanque -d vabanque"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/vabanque
+      DB_USER: vabanque
+      DB_PASSWORD: ${DB_PASSWORD}
+      WS_ALLOWED_ORIGINS: https://${DOMAIN:?Ustaw DOMAIN w pliku .env}
+      SESSION_COOKIE_SECURE: "true"
+      REGISTRATION_CODE: ${REGISTRATION_CODE:-}
+      SAMPLES_OWNER: ${SAMPLES_OWNER:-Bajczel}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  web:
+    build: ./frontend
+    environment:
+      DOMAIN: ${DOMAIN}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      # Certificates: keep them, otherwise Let's Encrypt rate limits may block new ones.
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  db-data:
+  caddy-data:
+  caddy-config:

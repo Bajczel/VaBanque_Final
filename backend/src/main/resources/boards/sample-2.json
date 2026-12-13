@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "title": "Plansza przykładowa: Rozmaitości",
+  "description": "Kuchnia, mitologia, sztuka, bajki i nie tylko",
+  "rounds": [
+    {
+      "type": "SINGLE",
+      "categories": [
+        {
+          "title": "Kuchnia",
+          "questions": [
+            { "value": 100, "prompt": "Z jakiego warzywa przygotowuje się tradycyjny barszcz czerwony?", "answer": "Z buraków", "alternatives": ["Buraki", "Burak", "Burak ćwikłowy"] },
+            { "value": 200, "prompt": "Z jakiego kraju pochodzi pizza?", "answer": "Z Włoch", "alternatives": ["Włochy"] },
+            { "value": 300, "prompt": "Jak nazywa się włoski deser z biszkoptów nasączonych kawą, przełożonych kremem z mascarpone?", "answer": "Tiramisu" },
+            { "value": 400, "prompt": "Jaka przyprawa, pozyskiwana ze znamion kwiatów krokusa, jest uważana za najdroższą na świecie?", "answer": "Szafran" },
+            { "value": 500, "prompt": "Jak nazywa się francuski sos z masła i żółtek, doprawiony estragonem?", "answer": "Sos bearneński", "alternatives": ["Bearneński", "Béarnaise", "Bearnaise"] }
+          ]
+        },
+        {
+          "title": "Mitologia",
+          "questions": [
+            { "value": 100, "prompt": "Kto był najważniejszym z bogów olimpijskich w mitologii greckiej?", "answer": "Zeus" },
+            { "value": 200, "prompt": "Jak nazywał się rzymski odpowiednik greckiego boga wojny Aresa?", "answer": "Mars" },
+            { "value": 300, "prompt": "Kto w mitologii greckiej wykradł bogom ogień i podarował go ludziom?", "answer": "Prometeusz" },
+            { "value": 400, "prompt": "Jak nazywał się trzygłowy pies strzegący wejścia do Hadesu?", "answer": "Cerber", "alternatives": ["Kerberos"] },
+            { "value": 500, "prompt": "Jak nazywa się młot nordyckiego boga Thora?", "answer": "Mjölnir", "alternatives": ["Mjolnir", "Mjöllnir"] }
+          ]
+        },
+        {
+          "title": "Języki świata",
+          "questions": [
+            { "value": 100, "prompt": "Jak po angielsku powiedzieć „dziękuję”?", "answer": "Thank you", "alternatives": ["Thanks"] },
+            { "value": 200, "prompt": "Jaki język urzędowy obowiązuje w Brazylii?", "answer": "Portugalski" },
+            { "value": 300, "prompt": "Jak nazywa się sztuczny język stworzony przez Ludwika Zamenhofa?", "answer": "Esperanto" },
+            { "value": 400, "prompt": "Który język ma najwięcej rodzimych użytkowników na świecie?", "answer": "Chiński mandaryński", "alternatives": ["Mandaryński", "Chiński"] },
+            { "value": 500, "prompt": "Ile liter ma polski alfabet?", "answer": "32" }
+          ]
+        },
+        {
+          "title": "Gry i zabawy",
+          "questions": [
+            { "value": 100, "prompt": "Ile kart ma standardowa talia bez jokerów?", "answer": "52" },
+            { "value": 200, "prompt": "Ile wynosi suma oczek na wszystkich ściankach zwykłej kostki do gry?", "answer": "21" },
+            { "value": 300, "prompt": "Która figura szachowa porusza się „po literze L”?", "answer": "Skoczek", "alternatives": ["Koń", "Konik"] },
+            { "value": 400, "prompt": "Jak nazywa się gra z układaniem spadających klocków, stworzona w ZSRR w 1984 roku?", "answer": "Tetris" },
+            { "value": 500, "prompt": "Ile kamieni liczy standardowy zestaw domina (od 0–0 do 6–6)?", "answer": "28" }
+          ]
+        },
+        {
+          "title": "Wynalazki i odkrycia",
+          "questions": [
+            { "value": 100, "prompt": "Komu przyznano w 1876 roku patent na telefon?", "answer": "Alexander Graham Bell", "alternatives": ["Bell", "Graham Bell"] },
+            { "value": 200, "prompt": "Który polski farmaceuta skonstruował lampę naftową?", "answer": "Ignacy Łukasiewicz", "alternatives": ["Łukasiewicz"] },
+            { "value": 300, "prompt": "Kto około 1450 roku wynalazł w Europie druk ruchomą czcionką?", "answer": "Johannes Gutenberg", "alternatives": ["Gutenberg", "Jan Gutenberg"] },
+            { "value": 400, "prompt": "Jacy bracia w 1903 roku wykonali pierwszy kontrolowany lot samolotem z silnikiem?", "answer": "Bracia Wright", "alternatives": ["Wright", "Wrightowie"] },
+            { "value": 500, "prompt": "Który polski matematyk jako pierwszy, w 1932 roku, złamał szyfr Enigmy?", "answer": "Marian Rejewski", "alternatives": ["Rejewski"] }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "DOUBLE",
+      "categories": [
+        {
+          "title": "Sztuka",
+          "questions": [
+            { "value": 200, "prompt": "Kto namalował „Mona Lisę”?", "answer": "Leonardo da Vinci", "alternatives": ["Leonardo", "Da Vinci"] },
+            { "value": 400, "prompt": "Który holenderski malarz, autor „Słoneczników”, obciął sobie fragment ucha?", "answer": "Vincent van Gogh", "alternatives": ["Van Gogh"] },
+            { "value": 600, "prompt": "Kto namalował obraz „Bitwa pod Grunwaldem”?", "answer": "Jan Matejko", "alternatives": ["Matejko"] },
+            { "value": 800, "prompt": "Jak nazywa się kierunek w malarstwie zapoczątkowany przez Picassa i Braque'a?", "answer": "Kubizm" },
+            { "value": 1000, "prompt": "Kto wyrzeźbił posąg Dawida, który stoi we Florencji?", "answer": "Michał Anioł", "alternatives": ["Michelangelo", "Michał Anioł Buonarroti"] }
+          ]
+        },
+        {
+          "title": "Pieniądze",
+          "questions": [
+            { "value": 200, "prompt": "Jak nazywa się waluta Wielkiej Brytanii?", "answer": "Funt szterling", "alternatives": ["Funt"] },
+            { "value": 400, "prompt": "Jak nazywa się waluta Japonii?", "answer": "Jen", "alternatives": ["Jeny", "Yen"] },
+            { "value": 600, "prompt": "W którym roku banknoty i monety euro weszły do obiegu?", "answer": "2002" },
+            { "value": 800, "prompt": "Który król widnieje na polskim banknocie 100 zł?", "answer": "Władysław Jagiełło", "alternatives": ["Jagiełło", "Władysław II Jagiełło"] },
+            { "value": 1000, "prompt": "Jak nazywa się zjawisko ogólnego spadku cen w gospodarce?", "answer": "Deflacja" }
+          ]
+        },
+        {
+          "title": "Bajki",
+          "questions": [
+            { "value": 200, "prompt": "Jak ma na imię przyjaciel Bolka z polskiej kreskówki?", "answer": "Lolek" },
+            { "value": 400, "prompt": "Jak nazywa się miś z dobranocki, który ma jedno klapnięte ucho?", "answer": "Miś Uszatek", "alternatives": ["Uszatek"] },
+            { "value": 600, "prompt": "Jak nazywa się żółta gąbka, która mieszka w ananasie na dnie oceanu?", "answer": "SpongeBob", "alternatives": ["SpongeBob Kanciastoporty", "Spongebob"] },
+            { "value": 800, "prompt": "Jak ma na imię lew, główny bohater filmu „Król Lew”?", "answer": "Simba" },
+            { "value": 1000, "prompt": "Które studio stworzyło film „Toy Story” z 1995 roku?", "answer": "Pixar" }
+          ]
+        },
+        {
+          "title": "Ciało człowieka",
+          "questions": [
+            { "value": 200, "prompt": "Ile zębów ma dorosły człowiek razem z zębami mądrości?", "answer": "32" },
+            { "value": 400, "prompt": "Który narząd wytwarza insulinę?", "answer": "Trzustka" },
+            { "value": 600, "prompt": "Jaki jest największy narząd ludzkiego ciała?", "answer": "Skóra" },
+            { "value": 800, "prompt": "Jak nazywa się najdłuższa kość w ciele człowieka?", "answer": "Kość udowa", "alternatives": ["Udowa"] },
+            { "value": 1000, "prompt": "Jak nazywa się najmniejsza kość w ciele człowieka?", "answer": "Strzemiączko" }
+          ]
+        },
+        {
+          "title": "Motoryzacja",
+          "questions": [
+            { "value": 200, "prompt": "Z jakiego kraju pochodzi marka Ferrari?", "answer": "Z Włoch", "alternatives": ["Włochy"] },
+            { "value": 400, "prompt": "Jaki samochód nazywano w Polsce „maluchem”?", "answer": "Fiat 126p", "alternatives": ["Fiat 126", "126p", "Polski Fiat 126p"] },
+            { "value": 600, "prompt": "Która niemiecka marka ma w logo cztery splecione pierścienie?", "answer": "Audi" },
+            { "value": 800, "prompt": "Kto wprowadził taśmę montażową do masowej produkcji samochodu Model T?", "answer": "Henry Ford", "alternatives": ["Ford"] },
+            { "value": 1000, "prompt": "Jak nazywał się samochód osobowy produkowany przez FSO w latach 1951–1973 na licencji radzieckiej Pobiedy?", "answer": "Warszawa", "alternatives": ["FSO Warszawa"] }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "FINAL",
+      "categories": [
+        {
+          "title": "Wielcy podróżnicy",
+          "questions": [
+            { "value": 0, "prompt": "Kto dowodził pierwszą wyprawą dookoła świata, choć sam zginął w jej trakcie na Filipinach?", "answer": "Ferdynand Magellan", "alternatives": ["Magellan", "Fernão de Magalhães"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

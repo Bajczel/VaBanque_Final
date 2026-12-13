@@ -1,0 +1,20 @@
+import { createContext, useContext } from 'react';
+import type { User } from '../api/auth';
+
+export interface AuthState {
+  user: User | null;
+  /** The first session check has not finished yet. */
+  loading: boolean;
+  registrationCodeRequired: boolean;
+  login: (username: string, password: string) => Promise<void>;
+  register: (username: string, password: string, registrationCode: string) => Promise<void>;
+  logout: () => Promise<void>;
+}
+
+export const AuthContext = createContext<AuthState | null>(null);
+
+export function useAuth(): AuthState {
+  const auth = useContext(AuthContext);
+  if (!auth) throw new Error('useAuth must be used inside <AuthProvider>');
+  return auth;
+}
